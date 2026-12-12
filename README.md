@@ -136,7 +136,7 @@ commercial performance.
 Example:
 
 ``` markdown
-![Dashboard Overview](Dashboard/Pics/Uk.jpg)
+![UK Railway Dashboard](./Dashboard/Pics/Uk.jpg)
 ```
 
 ## Data Source
